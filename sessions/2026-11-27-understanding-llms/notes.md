@@ -80,11 +80,11 @@ many token positions in parallel.
 
 **Discussion check:** Which labels fit each model, and why?
 
-| Model | Large language model? | Transformer? | Why? |
-| --- | --- | --- | --- |
-| [GPT-3](https://arxiv.org/abs/2005.14165) | Yes | Yes | It uses a transformer decoder to predict the next token in text. |
-| [Mamba-3B](https://arxiv.org/abs/2312.00752) | Yes | No | It also predicts the next token, but updates a running state instead of using self-attention. |
-| [Vision Transformer (ViT) image classifier](https://arxiv.org/abs/2010.11929) | No | Yes | Its transformer processes image patches to predict a label for the whole image. |
+| Model | Neural architecture | Large language model? | Transformer? | Why? |
+| --- | --- | --- | --- | --- |
+| [GPT-3](https://arxiv.org/abs/2005.14165) | Decoder-only transformer | Yes | Yes | It uses earlier tokens to predict the next token in text. |
+| [Mamba-3B](https://arxiv.org/abs/2312.00752) | Selective state-space model | Yes | No | It predicts the next token by updating a running state rather than using transformer self-attention. |
+| [Vision Transformer (ViT) image classifier](https://arxiv.org/abs/2010.11929) | Transformer encoder | No | Yes | It processes image patches to predict a label for the whole image. |
 
 ## Follow one sentence through the model
 
@@ -124,6 +124,9 @@ examples, including that *moved indoors* need not mean *called off*.
 | Pretraining | For a GPT-style model, the actual next token in each training passage is the target. No one has to label every sentence. | Prediction errors guide updates to the model's adjustable numbers, its **parameters**. |
 | Fine-tuning | A smaller set of examples targets a behavior: requests paired with good responses for instruction following, or notices paired with event-status labels for classification. | Training adjusts parameters toward the chosen behavior. |
 | Inference | The visitor supplies a question and perhaps a corrected notice. No training target is required. | The context changes; ordinarily the parameters do not. |
+
+A **foundation model** is pretrained on broad data and can be adapted to many
+tasks. The museum could use it as-is or fine-tune it to classify event notices.
 
 “Large” usually describes a model with many parameters trained on a great
 deal of text; tokens measure text, not model size. A broad prediction task
