@@ -72,6 +72,20 @@ passes through.
 | Recurrent neural network (RNN) | Each step updates a running state using the current input and the previous state. | As an RNN reads a notice word by word, the state can carry the concert time forward after the text turns to the venue. |
 | Transformer | Self-attention lets a token draw more on some token positions than on others. | In “The concert moved indoors because of rain. It still starts at six,” the model can connect *It* to *concert* rather than the nearer noun *rain*. |
 
+**Does an LLM have to be a transformer?** No. *Large language model* tells
+us about scale and what the model is trained to do; *transformer* tells us
+how the network is built. Transformers are a common choice for language:
+self-attention connects words across a passage, and training can process
+many token positions in parallel.
+
+**Discussion check:** Which labels fit each model, and why?
+
+| Model | Large language model? | Transformer? | Why? |
+| --- | --- | --- | --- |
+| [GPT-3](https://arxiv.org/abs/2005.14165) | Yes | Yes | It uses a transformer decoder to predict the next token in text. |
+| [Mamba-3B](https://arxiv.org/abs/2312.00752) | Yes | No | It also predicts the next token, but updates a running state instead of using self-attention. |
+| [Vision Transformer (ViT) image classifier](https://arxiv.org/abs/2010.11929) | No | Yes | Its transformer processes image patches to predict a label for the whole image. |
+
 ## Follow one sentence through the model
 
 A language model works with **tokens**: pieces of text that might be a word,
