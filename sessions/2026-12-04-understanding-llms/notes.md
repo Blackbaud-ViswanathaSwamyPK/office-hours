@@ -1,6 +1,6 @@
 # Understanding large language models
 
-27 November 2026 | Theory and discussion | 30 minutes
+4 December 2026 | Theory and discussion | 30 minutes
 
 Suppose a museum moves a concert from the courtyard to the reading room.
 A language model can rewrite the announcement in a warmer tone. Can it also
