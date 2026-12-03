@@ -66,7 +66,7 @@ sessions/
 
 Repository support: [conventions](CONVENTIONS.md), [corrections](CORRECTIONS.md), [editing coordination](SESSION_STATE.md), [handoff index](HANDOFF.md), and [knowledge index](MEMORY.md). These supplement shared governance; they do not imply completed office-hours sessions.
 
-- Prepared: [27 November 2026 - Understanding LLMs](sessions/2026-11-27-understanding-llms/notes.md), a theory and discussion session.
+- Prepared: [4 December 2026 - Understanding LLMs](sessions/2026-12-04-understanding-llms/notes.md), a theory and discussion session.
 - Next: record anonymized questions and any agreed follow-ups after the discussion.
 
 ## Ground rules

@@ -1,6 +1,6 @@
 # Understanding large language models
 
-27 November 2026 | Theory and discussion | 30 minutes
+4 December 2026 | Theory and discussion | 30 minutes
 
 Suppose a museum moves a concert from the courtyard to the reading room.
 A language model can rewrite the announcement in a warmer tone. Can it also
@@ -57,6 +57,35 @@ Think of five questions the museum might ask:
 can both use deep learning. Only the second task asks for new content. That
 is why *generative AI* and *large language model* are not interchangeable.
 
+### What makes one neural network different from another?
+
+An **artificial neural network (ANN)** is a model made of connected units
+whose weights are learned from examples. **Deep learning** uses networks
+with many layers, each transforming what the previous layer produced.
+Depth tells us how many layers there are; architecture tells us how they
+process information. The designs below are alternatives, not stages an LLM
+passes through.
+
+| Architecture | How does it use context? | Museum example |
+| --- | --- | --- |
+| Convolutional neural network (CNN) | A learned filter looks for the same local pattern at different positions. | A filter can pick up a curved edge on a violin whether it appears on the left or right of a concert photo. |
+| Recurrent neural network (RNN) | Each step updates a running state using the current input and the previous state. | As an RNN reads a notice word by word, the state can carry the concert time forward after the text turns to the venue. |
+| Transformer | Self-attention lets a token draw more on some token positions than on others. | In “The concert moved indoors because of rain. It still starts at six,” the model can connect *It* to *concert* rather than the nearer noun *rain*. |
+
+**Does an LLM have to be a transformer?** No. *Large language model* tells
+us about scale and what the model is trained to do; *transformer* tells us
+how the network is built. Transformers are a common choice for language:
+self-attention connects words across a passage, and training can process
+many token positions in parallel.
+
+**Discussion check:** Which labels fit each model, and why?
+
+| Model | Neural architecture | Large language model? | Transformer? | Why? |
+| --- | --- | --- | --- | --- |
+| [GPT-3](https://arxiv.org/abs/2005.14165) | Decoder-only transformer | Yes | Yes | It uses earlier tokens to predict the next token in text. |
+| [Mamba-3B](https://arxiv.org/abs/2312.00752) | Selective state-space model | Yes | No | It predicts the next token by updating a running state rather than using transformer self-attention. |
+| [Vision Transformer (ViT) image classifier](https://arxiv.org/abs/2010.11929) | Transformer encoder | No | Yes | It processes image patches to predict a label for the whole image. |
+
 ## Follow one sentence through the model
 
 A language model works with **tokens**: pieces of text that might be a word,
@@ -95,6 +124,9 @@ examples, including that *moved indoors* need not mean *called off*.
 | Pretraining | For a GPT-style model, the actual next token in each training passage is the target. No one has to label every sentence. | Prediction errors guide updates to the model's adjustable numbers, its **parameters**. |
 | Fine-tuning | A smaller set of examples targets a behavior: requests paired with good responses for instruction following, or notices paired with event-status labels for classification. | Training adjusts parameters toward the chosen behavior. |
 | Inference | The visitor supplies a question and perhaps a corrected notice. No training target is required. | The context changes; ordinarily the parameters do not. |
+
+A **foundation model** is pretrained on broad data and can be adapted to many
+tasks. The museum could use it as-is or fine-tune it to classify event notices.
 
 “Large” usually describes a model with many parameters trained on a great
 deal of text; tokens measure text, not model size. A broad prediction task
@@ -135,6 +167,7 @@ or agreed follow-ups have been recorded yet.
 
 ## Further reading
 
+- Goodfellow, Bengio, and Courville, [Deep Learning](https://www.deeplearningbook.org/), chapters 6, 9, and 10: feedforward, convolutional, and recurrent networks.
 - Sebastian Raschka, [Build a Large Language Model (From Scratch)](https://www.manning.com/books/build-a-large-language-model-from-scratch), chapter 1: model foundations and the training lifecycle.
 - Vaswani et al., [Attention Is All You Need](https://arxiv.org/abs/1706.03762): the original encoder-decoder transformer.
 - Devlin et al., [BERT](https://arxiv.org/abs/1810.04805): bidirectional pretraining.

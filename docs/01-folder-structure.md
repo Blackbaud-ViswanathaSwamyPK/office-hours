@@ -23,7 +23,7 @@ office-hours/
 |   |-- 01-folder-structure.md   This guide
 |   `-- prompts/                 Claude and Copilot repository workflow guides
 `-- sessions/
-    `-- 2026-11-27-understanding-llms/
+    `-- 2026-12-04-understanding-llms/
         `-- notes.md             Theory, discussion prompts, Q&A, and follow-ups
 ```
 
@@ -40,7 +40,7 @@ office-hours/
 
 ## Inside a session: Understanding LLMs
 
-The [Understanding LLMs notes](../sessions/2026-11-27-understanding-llms/notes.md)
+The [Understanding LLMs notes](../sessions/2026-12-04-understanding-llms/notes.md)
 hold the agenda and discussion questions. No `src/` is needed for a theory
 session. Add that folder only when a session has runnable code.
 
