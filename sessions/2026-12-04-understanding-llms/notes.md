@@ -1,6 +1,8 @@
 # Understanding large language models
 
-4 December 2026 | Theory and discussion | 30 minutes
+4 December 2026 | FENXT BB India team | Theory and discussion | 30 minutes
+
+[All sessions](../../README.md#sessions)
 
 Suppose a museum moves a concert from the courtyard to the reading room.
 A language model can rewrite the announcement in a warmer tone. Can it also
@@ -162,8 +164,8 @@ but it must fit the device, and someone must evaluate it and maintain updates.
 
 ## Q&A and follow-ups
 
-The questions above are for the discussion. No attendee questions, answers,
-or agreed follow-ups have been recorded yet.
+The prompts above start the discussion. Team questions, the answers we reach,
+and agreed follow-ups will be recorded here after the session, without names.
 
 ## Further reading
 

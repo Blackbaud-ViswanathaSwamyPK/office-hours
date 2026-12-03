@@ -6,4 +6,4 @@ Link an active plan below once it exists. Do not copy its status, validation res
 
 The plan tracks preparation work and links to session notes; the notes remain the source for questions, answers, and follow-ups. Do not copy attendee information here.
 
-No active plan is indexed. The next learning step remains agreement on the first session's topic and scope; see [README progress](README.md#progress).
+No active plan is indexed. For the next step, see [README progress](README.md#progress).

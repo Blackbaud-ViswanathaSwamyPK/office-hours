@@ -6,9 +6,8 @@ guides and tooling live outside the session folders.
 ## Layout
 
 ```text
-office-hours/
+swamy-fenxt-office-hours/
 |-- README.md                    Start here: purpose, workflow, and progress
-|-- LICENSE                      Terms for reuse
 |-- AGENTS.md, AGENTS.repo.md    Shared standards and office-hours rules
 |-- CLAUDE.md                    Entry point for Claude Code
 |-- CONVENTIONS.md               How to prepare and check session material
@@ -31,7 +30,7 @@ office-hours/
 
 | Path | Holds | Keep out | Status |
 | --- | --- | --- | --- |
-| Repository root | Overview, license, rules, and coordination files | A talk's agenda or Q&A | Present |
+| Repository root | Overview, rules, and coordination files | A talk's agenda or Q&A | Present |
 | `.claude/`, `.github/` | Assistant tooling and repository automation | Session examples | Present |
 | `docs/` | Guides for people maintaining this repository | Audience notes and runnable demos | Present |
 | `docs/prompts/` | Prompts for working on the repository | Prompts used to demonstrate a model during a talk | Present |
